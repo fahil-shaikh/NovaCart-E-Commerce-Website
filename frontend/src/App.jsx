@@ -920,8 +920,19 @@ const handleUpdateOrderStatus = async (orderId, status) => {
 
 
           {user.is_admin && (
-            <span className="admin-badge">Store Admin</span>
-          )}
+  <button
+    type="button"
+    className="admin-badge"
+    style={{ border: 'none', cursor: 'pointer' }}
+    onClick={() => {
+      document.getElementById('products')?.scrollIntoView({
+        behavior: 'smooth',
+      })
+    }}
+  >
+    Store Admin
+  </button>
+)}
 
           <button
             type="button"
