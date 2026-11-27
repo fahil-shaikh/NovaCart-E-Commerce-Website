@@ -204,3 +204,23 @@ node --check server.js
 **Task:** Task 4 – E-Commerce Website
 
 **Project:** NovaCart
+
+## Project Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/01-homepage.png)
+
+### 2. Shopping Cart
+![Shopping Cart](screenshots/02-shopping-cart.png)
+
+### 3. Checkout
+![Checkout](screenshots/03-checkout.png)
+
+### 4. My Orders
+![My Orders](screenshots/04-my-orders.png)
+
+### 5. Admin Order Management
+![Admin Order Management](screenshots/05-admin-order-management.png)
+
+### 6. Admin Product Management
+![Admin Product Management](screenshots/06-admin-product-management.png)
