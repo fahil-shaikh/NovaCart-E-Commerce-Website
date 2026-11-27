@@ -952,13 +952,12 @@ app.patch(
       const { status } = req.body
 
       const allowedStatuses = [
-        'PENDING',
-        'CONFIRMED',
-        'PROCESSING',
-        'SHIPPED',
-        'DELIVERED',
-        'CANCELLED',
-      ]
+  'PENDING',
+  'CONFIRMED',
+  'PROCESSING',
+  'SHIPPED',
+  'DELIVERED',
+]
 
       if (!Number.isSafeInteger(orderId) || orderId <= 0) {
         return res.status(400).json({
